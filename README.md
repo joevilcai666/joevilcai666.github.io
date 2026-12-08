@@ -40,7 +40,7 @@ npm run preview
 | 中文文章与英文对应稿 | `src/content/blog/`、`src/content/blog-en/` |
 | 页面主题与排版 | `src/styles/portfolio.css` |
 | 页面、详情和文章布局 | `src/pages/`、`src/components/bodies/`、`src/layouts/` |
-| 项目封面与 Health 交互演示 | `public/projects/`、`public/prototypes/origin-health/` |
+| 项目封面 | `public/projects/` |
 
 首页、列表与详情共用项目数据。新文章以同名文件提供中英文版本；标记 `draft: true` 的文章不发布。文章日期为作者选择的展示日期。
 
